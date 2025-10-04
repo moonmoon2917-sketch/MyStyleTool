@@ -37,14 +37,20 @@ class MyStyleToolDialog(QtWidgets.QDialog):
 		self.nameLayout = QtWidgets.QHBoxLayout()
 		self.mainLayot.addLayout(self.nameLayout)
 
-		self.nameIconLabel = QtWidgetsQLabel()
-		self.nameIconPixmap = QtGui.QPixmap(f"{ROOT_RESOURCE_DIR}/png/penguin.png")
-		self.nameLabel = QtWidgets.QLabel('Name :')
+		#self.nameIconLabel = QtWidgetsQLabel()
+		#self.nameIconPixmap = QtGui.QPixmap(f"{ROOT_RESOURCE_DIR}/png/penguin.png")
+		self.nameLabel = QtWidgets.QLabel('👻 Name :')
 
 		self.nameLabel.setStyleSheet(
 			'''
 				QLabel{
 					color: white;
+					background-color: #3C467B;
+					border-radius: 8px;
+					padding: 8px;
+					font-family: Papyrus;
+					font-size: 16px;
+					font-weight: bold;
 				}
 			'''
 		)
@@ -52,12 +58,16 @@ class MyStyleToolDialog(QtWidgets.QDialog):
 		self.nameLineEdit.setStyleSheet(
 			'''
 				QLineEdit {
-					color: black;
-					border-radius: 10px;
+					color: navy;
+					background-color: #3C467B;
+					border-radius: 8px;
 					padding: 8px;
 					font-family: Papyrus;
+					font-size: 16px;
 					font-weight: bold;
-				})
+				}
+			'''
+		)
 		self.nameLayout.addWidget(self.nameLabel)	
 		self.nameLayout.addWidget(self.nameLineEdit)
 
@@ -72,6 +82,7 @@ class MyStyleToolDialog(QtWidgets.QDialog):
 				border-radius: 10px;
 				padding: 8px;
 				font-family: Papyrus;
+				font-size: 16px;
 				font-weight: bold;
 				}
 				QPushButton:hover {
@@ -92,6 +103,7 @@ class MyStyleToolDialog(QtWidgets.QDialog):
 				border-radius: 10px;
 				padding: 8px;
 				font-family: Papyrus;
+				font-size: 16px;
 				font-weight: bold;
 				}
 				QPushButton:hover {
